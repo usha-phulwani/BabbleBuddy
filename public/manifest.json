@@ -1,0 +1,16 @@
+{
+  "short_name": "BabbleBuddy",
+  "name": "BabbleBuddy - Multilingual Hands-Free Learning",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "type": "image/png",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#fdfcf0",
+  "theme_color": "#b2c9ab",
+  "display": "standalone",
+  "orientation": "portrait"
+}

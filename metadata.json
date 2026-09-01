@@ -1,0 +1,6 @@
+{
+  "name": "BabbleBuddy",
+  "description": "A hands-free toddler language learning system featuring customizable 4-language sequence out of 8 supported world languages, interactive speech recognition loop, continuous broadcast mode, automatic multilingual vocabulary generator from English words, and parental progress analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

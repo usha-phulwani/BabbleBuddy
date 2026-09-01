@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #fdfcf0;
+  --text: #4a4a4a;
+  --sage: #b2c9ab;
+  --clay: #e29578;
+  --sky: #a8dadc;
+  --sun: #f4d35e;
+  --red: #e63946;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.natural-card {
+  background: white;
+  border-radius: 32px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.btn-pill {
+  border-radius: 9999px;
+  transition: all 0.2s ease-in-out;
+}

@@ -2,6 +2,20 @@
 
 A toddler vocabulary practice web app designed to help young children hear new words repeatedly in a familiar, comforting voice. Parents can record words and prompts in their own voice, configure a multilingual learning sequence, and guide practice sessions.
 
+**[Open the published BabbleBuddy app](https://babblebuddy.ai.studio/)**
+
+## Screenshots
+
+![BabbleBuddy — screenshot 1](./BabbleBuddy1.png)
+
+![BabbleBuddy — screenshot 2](./BabbleBuddy2.png)
+
+![BabbleBuddy — screenshot 3](./BabbleBuddy3.png)
+
+![BabbleBuddy — screenshot 4](./BabbleBuddy4.png)
+
+![BabbleBuddy — screenshot 5](./BabbleBuddy5.png)
+
 ## Project overview
 
 BabbleBuddy was developed as an independent, AI-assisted application project exploring how browser audio, customizable vocabulary and simple interactive experiences can support everyday family language practice.
@@ -65,4 +79,4 @@ public/manifest.json Web app metadata
 
 Parent recordings and practice settings are stored in the browser in the current implementation; clearing browser data may remove them. Custom words may be sent to a third-party translation endpoint when network translation is used. Use only non-sensitive words and obtain appropriate caregiver consent for microphone use. This is a portfolio learning prototype, not a clinically validated speech assessment or therapy tool.
 
-A public hosted demo URL is not currently listed for this repository. Use the local setup instructions to explore the application.
+Try the [published app](https://babblebuddy.ai.studio/) or use the local setup instructions to explore the application.

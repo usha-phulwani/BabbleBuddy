@@ -542,8 +542,8 @@ export default function App() {
         className="w-full max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#e4e3d5]"
       >
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-2xl bg-[#e29578] flex items-center justify-center text-white shadow-md shadow-[#e29578]/25 font-black text-xl">
-            👶
+          <div className="w-10 h-10 rounded-2xl bg-[#b2c9ab] flex items-center justify-center text-white shadow-md shadow-[#b2c9ab]/30 font-black text-xl">
+            🐣
           </div>
           <div>
             <div className="flex items-center gap-2">
